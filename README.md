@@ -26,4 +26,4 @@ Multi-country FP&A automation project with Python, SQL, Power BI and Tableau. Us
 - `powerbi`, `tableau`: dashboards (coming soon)
 
 ## Status
-Day 1 to 5 complete: data setup, SQL database, Python pipeline, Power BI data model and CFO dashboard visuals.
+Day 1 to 6 complete: data setup, SQL database, Python pipeline, Power BI data model, CFO dashboard visuals, forecast and budget variance scripts.
